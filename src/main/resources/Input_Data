@@ -1,0 +1,13 @@
+url=https://opensource-demo.orangehrmlive.com/web/index.php/auth/login
+
+userName=Admin
+password=admin123
+
+invalidUserName=Balaji
+pass=12345
+
+firstName=Balaji
+lastName=P
+emailId=balaji@gmail.com
+
+searchCandidate=Balaji P
