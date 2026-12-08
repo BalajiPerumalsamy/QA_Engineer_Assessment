@@ -1,4 +1,4 @@
-﻿# QA_Engineer_Assessment
+# QA_Engineer_Assessment
 # OrangeHRM Automation Testing Framework
 
  Project Overview
@@ -112,23 +112,45 @@ Positive Test Cases
 
 
 
- Project Structure
+## Project Structure
 
-src/test/java
-│
-├── BaseClass
-├── Pages
-│ ├── LoginPage
-│ ├── CandidatePage
-│ └── SearchCandidatePage
-│
-├── Tests
-│ ├── LoginTest
-│ ├── AddCandidateTest
-│ └── SearchCandidateTest
-├── Listeners
-└── Reports
-
+```
+QA_Engineer_Assessment
+├── Screenshots
+│   ├── verifyAddCandidate.png
+│   └── verifyLogin.png
+├── src
+│   ├── main
+│   │   ├── java/com
+│   │   │   ├── BasePage
+│   │   │   │   └── BaseClass.java
+│   │   │   └── orangeHRMPages
+│   │   │       ├── CandidatePage.java
+│   │   │       ├── Login_Page.java
+│   │   │       └── SearchPage.java
+│   │   └── resources
+│   │       └── Input_Data
+│   └── test/java/com
+│       ├── listeners
+│       │   └── MyListener.java
+│       ├── negativeTests
+│       │   ├── AddCandidateMandatoryFieldTest.java
+│       │   ├── EmailIDMandatoryFiledTest.java
+│       │   ├── FirstNameMandatoryTest.java
+│       │   ├── LastNameMandatoryFiledTest.java
+│       │   └── LoginPageTest.java
+│       ├── positiveTests
+│       │   ├── CandidatePageTest.java
+│       │   ├── LoginPageTest.java
+│       │   └── SearchPageTest.java
+│       └── reports
+│           └── ReportManager.java
+├── ExtentReport.html
+├── Testng.xml
+├── pom.xml
+├── .gitignore
+└── README.md
+```
 
 
  How to Run
